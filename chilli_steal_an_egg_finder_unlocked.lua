@@ -30484,7 +30484,7 @@ local __main = (function()
         pcall(function()
           i[5]:SetTeleportSetting("__ChilliFinderAutoLoad", true)
         end)
-        Mm, wm = ((queue_on_teleport or queueonteleport) or (syn and syn.queue_on_teleport)) or (fluxus and fluxus.queue_on_teleport), tostring(MI.ChilliFinderUrl or "https://api.luarmor.net/files/v4/loaders/130307ddb90b87125e0a381843ee1563.lua")
+        Mm, wm = ((queue_on_teleport or queueonteleport) or (syn and syn.queue_on_teleport)) or (fluxus and fluxus.queue_on_teleport), tostring(MI.ChilliFinderUrl or "https://raw.githubusercontent.com/e737573-web/Chilli/refs/heads/main/chilli_steal_an_egg_finder_unlocked.lua")
         if Mm then
           if not (MI.ChilliHubSaeCleanup) then
             if not (MI.VenyxSAE) then
